@@ -2,9 +2,13 @@
 
 **Heterogeneous agents, one fabric.**
 
-Synadia AI is the hub for everything related to the **NATS Agent Protocol** — a small, NATS-native wire format that lets any AI agent register itself, be discovered, and stream to anyone who speaks it — along with SDKs and ready-to-run plugins so you can put Claude Code, OpenClaw, PI, Hermes, or your own agent on a shared fabric without rewriting it.
+Synadia AI is the hub for everything related to the NATS Agent Protocol and the Synadia Agents SDKs.
 
-Read the launch: [**Heterogeneous agents, one fabric →**](https://synadia.com/blog/heterogeneous-agents-one-fabric)
+The **NATS Agent Protocol** is a small, NATS-native wire format that lets any AI agent register itself, be discovered, and stream to anyone who speaks it.
+
+Then use the **Synadia Agents SDKs** to put your own custom agent on the protocol, or drop in a ready-to-run plugin for Claude Code, OpenClaw, PI, or Hermes.
+
+Read about the launch and the vision: [**Heterogeneous agents, one fabric →**](https://synadia.com/blog/synadia-agents-agentic-ai-era-will-be-heterogeneous)
 
 ## Repositories
 
@@ -34,7 +38,4 @@ The NATS Agent Protocol treats every agent as a NATS micro service named `agents
 ## Adjacent orgs
 
 - [**nats-io**](https://github.com/nats-io) — The open-source NATS project (server, clients, JetStream)
-- [**synadia.ai**](https://synadia.com) — The commercial company behind NATS, providing a variety of NATS products and services, including a hosted global NATS supercluster. Use the NATS Agent Protocol quickly (and securely) without deploying and managing your own NATS server.
-
-## Community
-tbd
+- [**synadia.ai**](https://synadia.ai) — The commercial company behind NATS, providing a variety of NATS products and services, including [Synadia Cloud](https://www.synadia.com/cloud), a hosted global NATS supercluster. Use the NATS Agent Protocol quickly (and securely) without deploying and managing your own NATS server.
